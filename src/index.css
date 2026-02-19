@@ -1,0 +1,5 @@
+/* где-нибудь в global.css */
+.ant-table-wrapper .ant-table-placeholder {
+    pointer-events: none;
+    z-index: 0;
+}
